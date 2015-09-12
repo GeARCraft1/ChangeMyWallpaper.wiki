@@ -14,7 +14,7 @@ Instale os requisitos se não os tiver e rode o Programa.
 Instruções para Linux
 ### Requisitos
 
-* Project Mono (<http://www.mono-project.com/>)
+* [Project Mono] (http://www.mono-project.com/)
 
 ### Instruções
 Baixe o Pacote de Binários e utilize o comando mono para iniciar.
