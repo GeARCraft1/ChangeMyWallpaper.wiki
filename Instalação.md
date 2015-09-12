@@ -4,7 +4,7 @@
 * .NET Framework 4.5.2
 ### Automatico
 Baixe o Instalador e rode-o. Ele instalará os requisitos e o programa.
-### Portátil.
+### Portátil
 Instale os requisitos se não os tiver e rode o Programa.
 ## Linux
 ### Requisitos
